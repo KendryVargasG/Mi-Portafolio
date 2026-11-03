@@ -1,0 +1,209 @@
+/* Paleta de Colores*/
+
+:root{
+
+    --primary-color: #1E3A5F;
+    --secondary-color: #54C6A9;
+    --accent-color: #7ED7C1;
+    --light-color: #F5F7FA;
+    --dark-color: #303841;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        180deg,
+        #F5F7FA 0%,
+        #EAF5F2 100%
+    );
+
+    color: var(--dark-color);
+    overflow-x: hidden;
+
+}
+
+/* Nav*/
+
+.navbar{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+
+}
+
+.navbar img{
+
+    width: 50px;
+
+}
+
+.logo{
+
+    color: var(--primary-color);
+    font-size: 1.5rem;
+
+}
+
+nav{
+
+    display: flex;
+    gap: 30px;
+
+}
+
+nav a{
+
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 500;
+
+}
+
+nav a:hover{
+
+    color: var(--secondary-color);
+
+}
+
+.hero button{
+
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: white;
+    font-family: inherit;
+
+}
+
+.hero button:hover{
+
+    background-color: var(--secondary-color);
+
+}
+
+.hero{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 8%;
+
+}
+
+.hero-info{
+
+    max-width: 600px;
+
+}
+
+.hero-info h1{
+
+    font-size: 4rem;
+    color: var(--primary-color);
+
+}
+
+.hero-info h2{
+
+    color: var(--secondary-color);
+    margin: 20px 0;
+
+}
+
+.hero-info p{
+
+    line-height: 1.8;
+
+}
+
+.hero-image{
+
+     position: relative;
+
+}
+
+.section{
+
+    min-height: 100vh;
+    padding: 80px;
+
+}
+
+.speech-bubble{
+
+    background: white;
+    padding: 15px 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    font-weight: 500;
+    color: var(--primary-color);
+
+}
+
+.luna{
+
+    width: 450px;
+    max-width: 100%;
+    animation: flotar 3s ease-in-out infinite;
+
+}
+
+.luna-fixed{
+
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 120px;
+    z-index: 999;
+
+}
+
+.luna{
+
+    cursor: pointer;
+
+}
+
+.luna:hover{
+
+    filter: drop-shadow(0 0 15px #54C6A9);
+
+}
+
+
+/* ---------------------------------------------------------------------------------------------------------*/
+
+/* Animación de Luna Core*/
+
+@keyframes flotar {
+
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+
+}
+
+
