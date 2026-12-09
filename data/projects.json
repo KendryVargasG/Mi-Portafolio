@@ -5,7 +5,7 @@
       "name": "COLIBER",
       "subtitle": "E-commerce | Proyecto Generation Colombia",
       "status": "Entrega Final · Diciembre 2026",
-      "summary": "Plataforma de comercio electrónico desarrollada durante el programa Desarrollador(a) Junior Full-Stack/Java de Generation Colombia CH15. El proyecto fue diseñado para facilitar la compra y exploración de libros mediante una experiencia digital intuitiva que integra catálogo de productos, comunidad de lectores, autenticación de usuarios y herramientas de interacción. La solución fue desarrollada por un equipo de cinco integrantes bajo metodología Scrum, empleando herramientas colaborativas para planificación, diseño y control de versiones.",
+      "summary": "Plataforma de comercio electrónico desarrollada durante el programa Desarrollo Junior Full Stack Java — Generation Colombia | CH15 | 2026. El proyecto fue diseñado para facilitar la compra y exploración de libros mediante una experiencia digital intuitiva que integra catálogo de productos, comunidad de lectores, autenticación de usuarios y herramientas de interacción. La solución fue desarrollada por un equipo de cinco integrantes bajo metodología Scrum, empleando herramientas colaborativas para planificación, diseño y control de versiones.",
       "role": "Participé como Desarrolladora Full Stack y Project Manager dentro de un equipo de cinco integrantes. Contribuí al análisis de requerimientos, planificación de actividades mediante Scrum, seguimiento de tareas utilizando Trello, diseño colaborativo en Figma, desarrollo de funcionalidades Frontend y Backend, integración de módulos y coordinación del avance del proyecto hasta su entrega final.",
       "teamSize": 5,
       "methodology": "Scrum",
@@ -62,7 +62,7 @@
         "Bootstrap",
         "Firebase Authentication",
         "Formspree",
-        "N8N",
+        "n8n",
         "Git",
         "GitHub"
       ],
