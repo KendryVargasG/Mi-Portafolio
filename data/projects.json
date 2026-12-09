@@ -1,33 +1,57 @@
-
 {
   "projects": [
     {
       "id": "coliber",
       "name": "COLIBER",
-      "subtitle": "E-commerce de libros, Proyecto",
-      "status": "Entrega final · Diciembre 2026",
-      "summary": "Plataforma de comercio electrónico desarrollada durante el programa: Desarrollador(a) Junior Full-Stack/Java - Generation Colombia. El proyecto busca facilitar la comercialización de libros mediante una experiencia digital que integra funcionalidades de compra, interacción, comunidad de lectores, entre otras.",
-      "role": "Participación como desarrolladora Full Stack y Project Manager. Trabajo colaborativo con responsabilidades compartidas en Frontend y Backend. Participé en el análisis de requerimientos, desarrollo de funcionalidades, planificación y seguimiento de tareas del equipo.",
+      "subtitle": "E-commerce | Proyecto Generation Colombia",
+      "status": "Entrega Final · Diciembre 2026",
+      "summary": "Plataforma de comercio electrónico desarrollada durante el programa Desarrollador(a) Junior Full-Stack/Java de Generation Colombia CH15. El proyecto fue diseñado para facilitar la compra y exploración de libros mediante una experiencia digital intuitiva que integra catálogo de productos, comunidad de lectores, autenticación de usuarios y herramientas de interacción. La solución fue desarrollada por un equipo de cinco integrantes bajo metodología Scrum, empleando herramientas colaborativas para planificación, diseño y control de versiones.",
+      "role": "Participé como Desarrolladora Full Stack y Project Manager dentro de un equipo de cinco integrantes. Contribuí al análisis de requerimientos, planificación de actividades mediante Scrum, seguimiento de tareas utilizando Trello, diseño colaborativo en Figma, desarrollo de funcionalidades Frontend y Backend, integración de módulos y coordinación del avance del proyecto hasta su entrega final.",
+      "teamSize": 5,
+      "methodology": "Scrum",
+      "projectManagement": [
+        "Trello"
+      ],
+      "designTools": [
+        "Figma"
+      ],
       "sections": [
         {
           "label": "Funcionalidades desarrolladas",
           "items": [
-            "Plataforma de comercio electrónico",
-            "Comunidad de lectores",
-            "Newsletter",
-            "Sección Acerca de nosotros",
-            "Formularios de registro y suscripción",
-            "Inicio de sesión con Google"
+            "Catálogo digital de libros",
+            "Comunidad interactiva para lectores",
+            "Registro y autenticación de usuarios",
+            "Inicio de sesión mediante Google Authentication",
+            "Suscripción automática a newsletter",
+            "Formularios de registro y contacto",
+            "Diseño responsive para dispositivos móviles",
+            "Sección informativa Acerca de Nosotros"
           ]
         },
         {
           "label": "Participación en el proyecto",
           "items": [
-            "Desarrollo Frontend y Backend",
-            "Análisis de requerimientos",
-            "Planificación de actividades",
-            "Seguimiento de tareas",
-            "Trabajo colaborativo"
+            "Desarrollo de funcionalidades Frontend y Backend",
+            "Integración de servicios y formularios externos",
+            "Análisis y definición de requerimientos",
+            "Planificación y seguimiento de actividades",
+            "Gestión de tareas mediante Trello",
+            "Diseño colaborativo de interfaces en Figma",
+            "Control de versiones con Git y GitHub",
+            "Trabajo colaborativo bajo metodología Scrum",
+            "Participación en reuniones de planificación y seguimiento",
+            "Coordinación y monitoreo del avance del equipo"
+          ]
+        },
+        {
+          "label": "Metodología y herramientas",
+          "items": [
+            "Scrum",
+            "Trello",
+            "Figma",
+            "Git",
+            "GitHub"
           ]
         }
       ],
@@ -36,21 +60,26 @@
         "CSS3",
         "JavaScript",
         "Bootstrap",
-        "Firebase",
-        "N8N",
+        "Firebase Authentication",
         "Formspree",
+        "N8N",
         "Git",
         "GitHub"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Ver Demo",
+          "url": "https://mateovj03.github.io/proyecto-Coliber/HTML/vistaClientes/inicio.html"
+        }
+      ]
     },
     {
       "id": "lunaria",
       "name": "Lunaria",
       "subtitle": "Aplicación web de productividad y organización personal",
-      "status": "En desarrollo",
-      "summary": "Aplicación web de productividad diseñada para facilitar la organización personal mediante la gestión de tareas, planificación de actividades y seguimiento de hábitos. Desarrollada como proyecto individual durante el proceso de formación en Generation Colombia.",
-      "role": "Desarrolladora del proyecto. Responsable de la planificación, organización del trabajo mediante sprints y desarrollo individual de la aplicación.",
+      "status": "Entrega Final · Diciembre 2026",
+      "summary": "Aplicación web de productividad enfocada en la gestión eficiente del tiempo, organización de tareas y seguimiento de hábitos personales. El proyecto integra herramientas orientadas a mejorar la planificación diaria y fortalecer la productividad mediante el monitoreo constante de actividades.",
+      "role": "Desarrolladora del proyecto. Responsable de la planificación mediante sprints, diseño de la interfaz, organización del trabajo y desarrollo integral de la aplicación.",
       "sections": [
         {
           "label": "Funcionalidades",
@@ -59,16 +88,17 @@
             "Planificación de actividades",
             "Temporizador Pomodoro",
             "Seguimiento de hábitos",
-            "Sonidos ambientales"
+            "Sonidos ambientales para concentración"
           ]
         },
         {
           "label": "Desarrollo del proyecto",
           "items": [
             "Planificación mediante sprints",
-            "Diseño de interfaz",
+            "Diseño de experiencia de usuario",
             "Desarrollo de aplicación web",
-            "Organización y seguimiento de funcionalidades"
+            "Organización y seguimiento de funcionalidades",
+            "Gestión del ciclo de desarrollo individual"
           ]
         }
       ],
@@ -82,7 +112,7 @@
       ],
       "links": [
         {
-          "label": "Ver demo",
+          "label": "Ver Demo",
           "url": "https://kendryvargasg.github.io/Lunaria_Planificador-de-Tareas/"
         }
       ]
@@ -91,37 +121,51 @@
       "id": "sidein",
       "name": "SIDEIN",
       "subtitle": "Sistema Inteligente de Detección de Incendios",
-      "status": "En desarrollo · Prototipo avanzado",
-      "summary": "Sistema tecnológico orientado a la detección temprana de incendios mediante la integración de sensores, procesamiento de información y análisis de imágenes. El proyecto busca identificar posibles situaciones de riesgo y facilitar la generación de alertas.",
-      "role": "Desarrolladora del proyecto académico individual. Responsable del desarrollo del código, construcción de la maqueta del prototipo, circuitos, conexiones eléctricas y pruebas de funcionamiento.",
+      "status": "En desarrollo | Prototipo avanzado",
+      "summary": "Sistema inteligente orientado a la detección temprana de incendios mediante la integración de sensores, análisis de información y visión artificial. El proyecto busca identificar condiciones de riesgo, generar alertas oportunas y apoyar la respuesta ante emergencias mediante tecnologías IoT.",
+      "role": "Desarrolladora del proyecto académico individual. Responsable del diseño de la solución, desarrollo del código, construcción de la maqueta, integración de componentes electrónicos, conexiones eléctricas y pruebas funcionales del prototipo.",
       "sections": [
         {
           "label": "Avances del proyecto",
           "items": [
             "Desarrollo de código en Arduino IDE",
-            "Construcción de maqueta del prototipo",
-            "Integración de circuitos y conexiones eléctricas",
-            "Pruebas del sistema",
-            "Preparación y presentación del pitch"
+            "Construcción de maqueta funcional",
+            "Integración de circuitos y sensores",
+            "Pruebas y validación del sistema",
+            "Preparación y presentación del pitch técnico"
           ]
         },
         {
           "label": "Componentes contemplados en el diseño",
           "items": [
             "ESP32-CAM",
+            "Microcontrolador ESP32",
             "Sensores de temperatura y humedad",
             "Sensor de monóxido de carbono",
             "Análisis de imágenes mediante inteligencia artificial",
             "Módulo GPS",
+            "Piloto de Funcionamiento",
+            "Ventilador Automático",
             "Sistema de alarma",
-            "Dashboard web"
+            "Dashboard web para monitoreo"
           ]
         }
       ],
       "stack": [
-        "Arduino IDE"
+        "Arduino IDE",
+        "C++",
+        "ESP32-CAM",
+        "IoT",
+        "Sensores Ambientales",
+        "Inteligencia Artificial",
+        "Visión Artificial"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Ver Pitch",
+          "url": "https://canva.link/4wsdcyfbxtyrqhh"
+        }
+      ]
     }
   ]
 }
