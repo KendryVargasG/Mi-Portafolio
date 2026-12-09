@@ -427,3 +427,60 @@ a { color: inherit; }
   color: var(--color-text-muted);
   font-size: 0.9rem;
 }
+
+
+/* Ver más ( Tarjeta de Proyectos) */
+
+.project-card__details {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-2);
+  margin-top: auto;
+}
+
+.project-card__more {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-accent);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.project-card__more::-webkit-details-marker {
+  display: none;
+}
+
+.project-card__more::after {
+  content: "+";
+  font-size: 1.4rem;
+}
+
+.project-card__details[open] .project-card__more::after {
+  content: "−";
+}
+
+.more-close {
+  display: none;
+}
+
+.project-card__details[open] .more-open {
+  display: none;
+}
+
+.project-card__details[open] .more-close {
+  display: inline;
+}
+
+.project-card__expanded {
+  display: grid;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+}
+
+.project-card > .project-card__block {
+  margin-top: var(--space-2);
+}
+
+
+
