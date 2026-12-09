@@ -1,0 +1,127 @@
+
+{
+  "projects": [
+    {
+      "id": "coliber",
+      "name": "COLIBER",
+      "subtitle": "E-commerce de libros, Proyecto",
+      "status": "Entrega final · Diciembre 2026",
+      "summary": "Plataforma de comercio electrónico desarrollada durante el programa: Desarrollador(a) Junior Full-Stack/Java - Generation Colombia. El proyecto busca facilitar la comercialización de libros mediante una experiencia digital que integra funcionalidades de compra, interacción, comunidad de lectores, entre otras.",
+      "role": "Participación como desarrolladora Full Stack y Project Manager. Trabajo colaborativo con responsabilidades compartidas en Frontend y Backend. Participé en el análisis de requerimientos, desarrollo de funcionalidades, planificación y seguimiento de tareas del equipo.",
+      "sections": [
+        {
+          "label": "Funcionalidades desarrolladas",
+          "items": [
+            "Plataforma de comercio electrónico",
+            "Comunidad de lectores",
+            "Newsletter",
+            "Sección Acerca de nosotros",
+            "Formularios de registro y suscripción",
+            "Inicio de sesión con Google"
+          ]
+        },
+        {
+          "label": "Participación en el proyecto",
+          "items": [
+            "Desarrollo Frontend y Backend",
+            "Análisis de requerimientos",
+            "Planificación de actividades",
+            "Seguimiento de tareas",
+            "Trabajo colaborativo"
+          ]
+        }
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap",
+        "Firebase",
+        "N8N",
+        "Formspree",
+        "Git",
+        "GitHub"
+      ],
+      "links": []
+    },
+    {
+      "id": "lunaria",
+      "name": "Lunaria",
+      "subtitle": "Aplicación web de productividad y organización personal",
+      "status": "En desarrollo",
+      "summary": "Aplicación web de productividad diseñada para facilitar la organización personal mediante la gestión de tareas, planificación de actividades y seguimiento de hábitos. Desarrollada como proyecto individual durante el proceso de formación en Generation Colombia.",
+      "role": "Desarrolladora del proyecto. Responsable de la planificación, organización del trabajo mediante sprints y desarrollo individual de la aplicación.",
+      "sections": [
+        {
+          "label": "Funcionalidades",
+          "items": [
+            "Gestión de tareas",
+            "Planificación de actividades",
+            "Temporizador Pomodoro",
+            "Seguimiento de hábitos",
+            "Sonidos ambientales"
+          ]
+        },
+        {
+          "label": "Desarrollo del proyecto",
+          "items": [
+            "Planificación mediante sprints",
+            "Diseño de interfaz",
+            "Desarrollo de aplicación web",
+            "Organización y seguimiento de funcionalidades"
+          ]
+        }
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap",
+        "Git",
+        "GitHub"
+      ],
+      "links": [
+        {
+          "label": "Ver demo",
+          "url": "https://kendryvargasg.github.io/Lunaria_Planificador-de-Tareas/"
+        }
+      ]
+    },
+    {
+      "id": "sidein",
+      "name": "SIDEIN",
+      "subtitle": "Sistema Inteligente de Detección de Incendios",
+      "status": "En desarrollo · Prototipo avanzado",
+      "summary": "Sistema tecnológico orientado a la detección temprana de incendios mediante la integración de sensores, procesamiento de información y análisis de imágenes. El proyecto busca identificar posibles situaciones de riesgo y facilitar la generación de alertas.",
+      "role": "Desarrolladora del proyecto académico individual. Responsable del desarrollo del código, construcción de la maqueta del prototipo, circuitos, conexiones eléctricas y pruebas de funcionamiento.",
+      "sections": [
+        {
+          "label": "Avances del proyecto",
+          "items": [
+            "Desarrollo de código en Arduino IDE",
+            "Construcción de maqueta del prototipo",
+            "Integración de circuitos y conexiones eléctricas",
+            "Pruebas del sistema",
+            "Preparación y presentación del pitch"
+          ]
+        },
+        {
+          "label": "Componentes contemplados en el diseño",
+          "items": [
+            "ESP32-CAM",
+            "Sensores de temperatura y humedad",
+            "Sensor de monóxido de carbono",
+            "Análisis de imágenes mediante inteligencia artificial",
+            "Módulo GPS",
+            "Sistema de alarma",
+            "Dashboard web"
+          ]
+        }
+      ],
+      "stack": [
+        "Arduino IDE"
+      ],
+      "links": []
+    }
+  ]
+}

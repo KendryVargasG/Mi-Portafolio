@@ -1,169 +1,407 @@
 <!DOCTYPE html>
+
 <html lang="es">
 
 <head>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Kendry Y. Vargas Gaviria  | Desarrolladora Full Stack Java</title>
+  <meta name="description" content="KVG Tech Portfolio: Portafolio de Kendry Y. Vargas Gaviria, Desarrolladora Full Stack Java y Tecnóloga en Electrónica Industrial.">
 
-    <title>Kendry Y. Vargas Gaviria || Full Stack Java Junior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" 
-          rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+  
 
 </head>
 
+
 <body>
 
-    <!-- Barra de Navegación -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-<header
+  <header class="site-header">
 
-    class="navbar">
+    <nav class="nav container" aria-label="Navegación principal">
 
-    <!-- Logo -->
+        <a class="nav__brand" href="#inicio"> 
+            <span class="nav__brand-dot">Mi Portafolio Profesional</span>
+        </a>
 
-    <img src="img/Luna Core.png" alt="Luna Core">
-    <h2 class="logo"> Mi Portafolio </h2>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+            <span class="sr-only">Abrir menú</span>
+            <span class="nav__toggle-bar"></span>
+        </button>
 
-    
-    <!-- Menú Principal -->
-    <nav>
+        <ul class="nav__menu" id="nav-menu">
 
-        <a href="#acercademi">Acerca de mí</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
+            <li><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+            <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+            <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+            <li><a class="nav__link" href="#formacion">Formación</a></li>
+            <li><a class="nav__link" href="#contacto">Contacto</a></li>
+            <li><a class="nav__link" href="docs/CV-Kendry-Vargas.pdf" download>Descargar CV</a></li>
+
+        </ul>
 
     </nav>
 
-</header>
+  </header>
 
-    <!-- Hero -->
+  <main id="contenido">
 
-<main
+    <!-- Inicio -->
+    <section class="hero" id="inicio">
+        
+      <div class="container hero__grid">
 
-    class="hero">
+        <div class="hero__text">
+            
+          <h1 class="hero__title">Kendry Y. Vargas Gaviria</h1>
 
-    <!-- Información principal -->
+          <p class="hero__role">Desarrolladora Full Stack Java</p>
 
-<div class="hero-info">
+          <p class="hero__sub">Formación en Tecnología en Electrónica Industrial</p>
 
-        <h1>Kendry Y. Vargas Gaviria </h1>
+          <p class="hero__motto">Del circuito al código, de las ideas a las soluciones.</p>
 
-        <h2>
-            Desarrolladora Full Stack Java Junior ||
-            <br>
-            Tecnóloga en Electrónica Industrial
-        </h2>
+          <p class="hero__intro">
+            Desarrollo soluciones digitales que transforman ideas en experiencias funcionales, 
+            combinando programación, creatividad y pensamiento lógico.
+          </p>
 
-        <p>
-            Integro software y electrónica para crear
-            soluciones tecnológicas innovadoras,
-            funcionales y orientadas a las necesidades reales.
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn--secondary" href="#contacto">Contactar</a>
+          </div>
+
+        </div>
+
+    <!-- Espacio reservado para PULSO (SVG, paso 3) -->
+
+        <div class="hero__visual" id="pulso-slot" aria-hidden="true"></div>
+        </div>
+
+
+    </section>
+
+
+    <!-- Sobre Mí -->
+    <section class="section" id="sobre-mi">
+
+      <div class="container">
+        
+        <h2 class="section__title">Sobre Mí</h2>
+
+        <div class="about">
+
+          <p>
+            Soy desarrolladora Full Stack Java, enfocada en el diseño y construcción de soluciones digitales 
+            que responden a necesidades reales. Me caracterizo por mi pensamiento analítico, creatividad y 
+            capacidad para abordar problemas desde diferentes perspectivas. 
+            Mi formación en Tecnología en Electrónica Industrial complementa mi perfil y fortalece mi comprensión 
+            de los sistemas tecnológicos.
+          </p>
+          
+          <br>
+
+          <p>
+            Me interesa desarrollar aplicaciones funcionales, construir experiencias digitales y 
+            participar en proyectos que integren tecnología, innovación y resolución de problemas. 
+            Disfruto transformar ideas en soluciones mediante la programación y el desarrollo de software.
+          </p>
+
+        </div>
+
+        
+      </div>
+
+    </section>
+
+
+    <!-- Habiliades -->
+    <section class="section section--alt" id="habilidades">
+
+      <div class="container">
+
+        <h2 class="section__title">Habilidades Técnicas</h2>
+
+        <p class="section__lead">
+          Herramientas y tecnologías que utilizo para diseñar,
+          desarrollar e integrar soluciones digitales.
         </p>
 
-        <button>Ver Proyectos</button>
+        <div class="skills-grid">
 
-        <button>Descargar CV</button>
+          <!-- Frontend -->
 
-</div>
+          <article class="skill-card skill-card--applied">
 
-    <!-- Mascota de mi portafolio Luna Core -->
-   
-<div 
-    class="hero-image">
+            <h3 class="skill-card__title">Frontend Development</h3>
 
-    <!-- Mensaje de bienvenida de Luna -->
+            <p class="skill-card__desc">
+              Desarrollo de interfaces y experiencias web.
+            </p>
 
-    <div class="speech-bubble" id="speech">
-              
+            <ul class="chips">
 
-        ¡Hola! Soy Luna Core ♥
+              <li class="chip">HTML5</li>
+              <li class="chip">CSS3</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">Bootstrap</li>
 
-    </div>
+            </ul>
 
-    <img
-        class="luna"
-        src="img/Luna Core Bienvenida.png"
-        alt="Luna Core dando la Bienvenida">
+          </article>
 
-</div>
+          <!-- Backend -->
+          <article class="skill-card">
 
-    <!-- Secciones -->
+            <h3 class="skill-card__title">Backend Development</h3>
 
-</main>
+            <p class="skill-card__desc">
+              Programación, lógica de aplicaciones y servicios web.
+            </p>
 
-    <!-- Acerca de Mi -->
+            <ul class="chips">
 
-<section id="acercademi" class="section" >
+              <li class="chip">Java</li>
+              <li class="chip">POO</li>
+              <li class="chip">Spring Boot</li>
+              <li class="chip">Spring Security</li>
+              <li class="chip">REST APIs</li>
 
-</section>
+            </ul>
 
-    <!-- Habilidades -->
+          </article>
 
-<section id="habilidades">
+          <!-- DataBases y Herramientas -->
+          <article class="skill-card">
 
-    <h2>Habilidades</h2>
+            <h3 class="skill-card__title">Data & Development Tools</h3>
 
-    <!-- Desarrollo de Software -->
+            <p class="skill-card__desc">
+              Gestión de datos, control de versiones y automatización.
+            </p>
 
-    <div class="software">
+            <ul class="chips">
 
-        <h3>Desarrollo de Software</h3>
+              <li class="chip">MySQL</li>
+              <li class="chip">Firebase</li>
+              <li class="chip">Git</li>
+              <li class="chip">GitHub</li>
+              <li class="chip">N8N</li>
+              <li class="chip">Formspree</li>
 
-        <p>HTML</p>
-        <p>CSS</p>
-        <p>C++</p>
-        <p>JavaScript</p>
-        <p>Java</p>
-        <p>Spring Boot</p>
-        <p>Git</p>
-        <p>GitHub</p>
-        <p>Control de Versiones</p>
-        <p>SQL</p>
+            </ul>
 
-    </div>
+          </article>
 
-    <!-- Electrónica -->
+          <!-- Integración Tecnológica -->
+          <article class="skill-card">
 
-    <div class="electronics">
+            <h3 class="skill-card__title">Technology Integration</h3>
 
-        <h3>Electrónica Industrial</h3>
+            <p class="skill-card__desc">
+              Conocimientos complementarios en electrónica y sistemas.
+            </p>
 
-        <p>Electrónica Analógica</p>
-        <p>Electrónica Digital</p>
-        <p>Automatización</p>
-        <p>IOT</p>
-        <p>Sensores y Actuadores</p>
-        <p>Instrumentación Básica</p>
-        <p>Interpretación de Planos</p>
-        <p>PCB</p>
+            <ul class="chips">
 
-    </div>
+              <li class="chip">Arduino IDE</li>
+              <li class="chip">PLC Siemens LOGO!</li>
+              <li class="chip">Diseño de PCB</li>
+              <li class="chip">Lectura de planos</li>
+              <li class="chip">Circuitos eléctricos</li>
+              <li class="chip">Instrumentación Industrial</li>
 
-</section>
+            </ul>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
 
     <!-- Proyectos -->
+    <section class="section" id="proyectos">
 
-<section id="proyectos">
+      <div class="container">
 
-</section>
+        <h2 class="section__title">Proyectos</h2>
+        
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <p class="projects__loading">Cargando proyectos…</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Formación y Experiencia --> 
+    <section class="section section--alt" id="formacion">
+
+      <div class="container">
+
+        <h2 class="section__title">Formación y Experiencia</h2>
+
+        <p class="section__lead">
+          Una trayectoria que combina Formación Tecnológica,
+          Desarrollo de Software y Experiencia Profesional.
+        </p>
+       
+        <br>
+
+        <ol class="timeline">
+
+          <li class="timeline__item">
+
+            <h3 class="timeline__title">
+              Desarrolladora Full Stack Java
+            </h3>
+
+            <p class="timeline__org">Generation Colombia | CH15 | 2026</p>
+            <br>
+            <p class="timeline__detail">
+              Programa de formación en desarrollo de software,
+              orientado al diseño, construcción y mejora de aplicaciones,
+              sitios web y sistemas informáticos, con enfoque Frontend
+              y Backend.
+            </p>
+
+            <br>
+
+            <p class="timeline__detail">
+              <strong>Proyectos Relevantes:</strong>
+              COLIBER, E-commerce desarrollada en equipo, y
+              LUNARIA, planificador web de tareas
+              trabajado de manera individual.
+            </p>
+
+          </li>
+          <br>
+          <li class="timeline__item">
+
+            <h3 class="timeline__title">
+              Tecnología en Electrónica Industrial
+            </h3>
+
+            <p class="timeline__org">
+              Institución Universitaria Pascual Bravo
+            </p>
+            <br>
+            <p class="timeline__detail">
+              Formación tecnológica orientada a los sistemas electrónicos,
+              las telecomunicaciones y el control industrial. Conocimientos
+              en automatización, instrumentación, sistemas de control y
+              desarrollo de dispositivos electrónicos.
+            </p>
+
+            <br>
+
+            <p class="timeline__detail">
+              Formación que fortalece el pensamiento analítico,
+              la comprensión de sistemas y la integración tecnológica
+              para desarrollar soluciones a diferentes necesidades.
+            </p>
+
+          </li>
+          <br>
+          <li class="timeline__item">
+
+            <h3 class="timeline__title">
+              Experiencia profesional
+            </h3>
+
+            <p class="timeline__org">
+              6 años de trayectoria en áreas administrativas
+            </p>
+            <br>
+            <p class="timeline__detail">
+              Experiencia en organización de procesos, gestión
+              de información, comunicación y coordinación de tareas.
+              Competencias que aportan valor al trabajo colaborativo
+              y a la gestión de proyectos de software.
+            </p>
+
+          </li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
 
     <!-- Contacto -->
+    <section class="section" id="contacto">
 
-<section id="contacto">
+      <div class="container">
 
-</section>
+        <h2 class="section__title">Contacto</h2>
 
-    <!-- Footer-->
+        <p class="section__lead">¿Buscas desarrollar una idea o sumar talento a tu equipo? Conectemos.</p>
+        <br>
+        <ul class="contact-list">
 
-<footer>
+          <li>
 
-</footer>
-<script src="script.js"></script>
+            <a class="contact-link" href="mailto:kendryvargasg@gmail.com">
+              <span class="contact-link__label">Correo Electrónico: </span>
+              kendryvargasg@gmail.com
+            </a>
+
+          </li>
+
+          <li>
+
+            <a class="contact-link" href="https://www.linkedin.com/in/kendry-y-vargas-gaviria/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link__label">LinkedIn: </span>
+              Kendry Y. Vargas Gaviria
+            </a>
+
+          </li>
+
+          <li>
+
+            <a class="contact-link" href="https://github.com/KendryVargasG" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link__label">GitHub: </span>
+              Kendry Vargas G
+            </a>
+
+          </li>
+
+        </ul>
+        <br>
+        <a class="btn btn--primary" href="docs/CV-Kendry-Vargas.pdf" download>Descargar CV</a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <div class="container">
+      <p>© 2026 Kendry Y. Vargas Gaviria · Portafolio Profesional</p>
+    </div>
+
+  </footer>
+
+  <script type="module" src="JS/script.js"></script>
+
+  
 </body>
+
 
 </html>
