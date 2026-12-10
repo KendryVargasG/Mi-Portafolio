@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="ASSETS/CSS.Pulso/pulso.css">
   
 
 </head>
@@ -409,7 +410,51 @@
 
   </footer>
 
-  <script type="module" src="JS/script.js"></script>
+
+  <!-- Pulso: Asistente de navegación -->
+
+  <div id="pulso-container">
+
+      <button
+
+          id="pulso-avatar"
+
+          aria-label="Abrir asistente PULSO">
+
+          <img
+              src="ASSETS/img.Pulso/pulso-idle.png"
+              alt="PULSO mi Asistente de Presentación">
+
+      </button>
+
+  </div>
+
+<!-- Panel de conversación -->
+  <div
+    id="pulso-panel"
+    class="hidden">
+
+    <header>
+
+        <h3>PULSO</h3>
+
+        <button id="pulso-close">
+            ×
+        </button>
+
+    </header>
+
+    <div id="pulso-chat">
+
+  </div>
+
+</div>
+
+
+<script type="module" src="JS/script.js"></script>
+
+<script type="module" src="ASSETS/JS.Pulso/pulso.js"></script>
+
 
 
 </body>

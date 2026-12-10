@@ -1,0 +1,227 @@
+/* Contenedor */
+
+#pulso-container{
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+}
+
+/* Botón Principal */
+
+#pulso-avatar{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
+
+/* Pulso */
+
+#pulso-avatar img{
+    width: 180px;
+    height: auto;
+    display: block;
+
+    animation: pulsoBreath 3s ease-in-out infinite;
+
+    transition: transform 0.3s ease;
+}
+
+/* Efecto hover */
+
+#pulso-avatar:hover img{
+    transform: scale(1.05);
+}
+
+/* Responsive */
+
+@media (max-width: 768px){
+
+    #pulso-avatar img{
+        width: 110px;
+    }
+
+    #pulso-container{
+        bottom: 16px;
+        right: 16px;
+    }
+
+}
+
+/* Estados de Pulso */ 
+
+/* 01. Pulso en Reposo */
+
+@keyframes pulsoBreath {
+
+    0% {
+        transform: translateY(0px) scale(1);
+    }
+
+    50% {
+        transform: translateY(-3px) scale(1.02);
+    }
+
+    100% {
+        transform: translateY(0px) scale(1);
+    }
+
+}
+
+/* Panel de conversación */
+
+#pulso-panel{
+
+    display: none;
+
+    position: fixed;
+
+    bottom: 120px;
+
+    right: 24px;
+
+    width: 350px;
+
+    max-width: 90vw;
+
+    background: #101820;
+
+    border: 1px solid #00e5ff;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    z-index: 9998;
+
+    box-shadow:
+        0 0 20px rgba(0,229,255,.20);
+
+}
+
+/* Panel visible */
+
+#pulso-panel.active{
+
+    display:block;
+
+}
+
+/* Encabezado */
+
+#pulso-panel header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:14px 18px;
+
+    background:#122430;
+
+    border-bottom:1px solid #00e5ff;
+
+}
+
+/* Nombre */
+
+#pulso-panel h3{
+
+    margin:0;
+
+    color:#00e5ff;
+
+    font-family:'Space Grotesk',sans-serif;
+
+}
+
+/* Botón cerrar */
+
+#pulso-close{
+
+    border:none;
+
+    background:none;
+
+    color:#00e5ff;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+}
+
+/* Chat */
+
+#pulso-chat{
+
+    min-height:200px;
+
+    max-height:350px;
+
+    overflow-y:auto;
+
+    padding:16px;
+
+    color:white;
+
+    font-family:'Space Grotesk',sans-serif;
+
+}
+
+/* Mensaje del Panel de conversación */
+
+.pulso-message{
+
+    background: rgba(0,229,255,0.08);
+
+    border: 1px solid rgba(0,229,255,0.20);
+
+    border-radius: 12px;
+
+    padding: 14px;
+
+    color: white;
+
+    line-height: 1.6;
+
+}
+
+/* Opciones del Panel de conversación */
+
+.pulso-options {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+
+}
+
+.pulso-option {
+
+    background: #122430;
+    border: 1px solid #00e5ff;
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-family: 'Space Grotesk', sans-serif;
+
+    transition: 0.3s ease;
+
+}
+
+.pulso-option:hover {
+
+    background: #00e5ff;
+    color: #101820;
+
+}
