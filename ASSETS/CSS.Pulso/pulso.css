@@ -225,3 +225,9 @@
     color: #101820;
 
 }
+
+.pulso-message + .pulso-message{
+
+    margin-top: 12px;
+
+}
