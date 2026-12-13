@@ -7,7 +7,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title> Kendry Y. Vargas Gaviria  | Desarrolladora Full Stack Java</title>
-  <meta name="description" content="Mi portafolio Profesional:  Kendry Y. Vargas Gaviria, Desarrolladora Full Stack Java y Tecnóloga en Electrónica Industrial.">
+  <meta name="description" content="Mi Portafolio Profesional: Kendry Y. Vargas Gaviria, Desarrolladora Full Stack Java y Tecnóloga en Electrónica Industrial.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -97,6 +97,8 @@
 
         </div>
   
+      </div>
+
       </div>
 
     </section>
@@ -429,27 +431,37 @@
 
           id="pulso-avatar"
 
+          type="button"
+
+          aria-expanded="false"
+
+          aria-controls="pulso-panel"
+
           aria-label="Abrir asistente PULSO">
 
           <img
               src="ASSETS/img.Pulso/pulso-idle.webp"
-              alt="PULSO mi Asistente de Presentación">
+              width="360"
+              height="377"
+              alt="">
 
       </button>
 
   </div>
 
 <!-- Panel de conversación -->
-
+ 
   <div
+  
     id="pulso-panel"
-    class="hidden">
+    role="dialog"
+    aria-labelledby="pulso-title">
 
     <header>
 
-        <h3>PULSO</h3>
+        <h3 id="pulso-title">PULSO</h3>
 
-        <button id="pulso-close">
+        <button id="pulso-close" type="button" aria-label="Cerrar PULSO">
             ×
         </button>
 

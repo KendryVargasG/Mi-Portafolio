@@ -8,7 +8,7 @@ import {
 } from './pulso-ui.js';
 
 
-// 01. Saludo 
+// 01. Inicialización 
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     setTimeout(() => {
 
-        // Saludando
+        // Estado Pulso:  Saludando
 
         setState(PulsoStates.GREETING);
 
@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         setTimeout(() => {
 
-            // En Reposo
+            // Estado Pulso:  En Reposo
 
             setState(PulsoStates.IDLE);
 
