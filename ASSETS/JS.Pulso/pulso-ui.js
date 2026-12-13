@@ -1,5 +1,47 @@
 import { knowledge } from './pulso-knowledge.js';
 
+import {
+    PulsoStates,
+    setState
+} from './pulso-state.js';
+
+import {
+    goToSection
+} from './pulso-navigation.js';
+
+
+// Opciones del menú principal
+
+const mainOptions = [
+    ["about", "Conocer a Kendry Y. Vargas Gaviria"],
+    ["projects", "Explorar Proyectos"],
+    ["skills", "Ver Habilidades"],
+    ["contact", "Contacto"]
+];
+
+
+// Opciones de proyectos
+
+const projectOptions = [
+    ["coliber", "📚 COLIBER"],
+    ["lunaria", "🌙 LUNARIA"],
+    ["sidein", "🔥 SIDEIN"]
+];
+
+
+// Secciones del portafolio
+
+const sections = {
+    about: "sobre-mi",
+    projects: "proyectos",
+    skills: "habilidades",
+    contact: "contacto",
+    coliber: "coliber",
+    lunaria: "lunaria",
+    sidein: "sidein"
+};
+
+
 export function initUI() {
 
     const avatar =
@@ -14,34 +56,219 @@ export function initUI() {
     const chat =
         document.querySelector("#pulso-chat");
 
-    if (!avatar || !panel) return;
+
+    if (!avatar || !panel || !chat) return;
+
+
+    // Crear opciones de navegación
+
+    const createOptions = (options) => {
+
+        const buttons = options.map(([topic, label]) => {
+
+            return `
+                <button
+                    type="button"
+                    class="pulso-option"
+                    data-topic="${topic}">
+
+                    ${label}
+
+                </button>
+            `;
+
+        }).join("");
+
+
+        return `
+            <div class="pulso-options">
+
+                ${buttons}
+
+            </div>
+        `;
+
+    };
+
+
+    // Agregar contenido al chat
+
+    const addBlock = (html) => {
+
+        chat.insertAdjacentHTML("beforeend", html);
+
+        return chat.lastElementChild;
+
+    };
 
 
     const setOpen = (open) => {
+
         panel.classList.toggle("active", open);
+
         avatar.setAttribute("aria-expanded", String(open));
+
     };
 
 
     const close = () => {
+
         setOpen(false);
+
         avatar.focus();
+
     };
+
+
+    // Mostrar respuestas de PULSO
+
+    const showAnswer = (topic) => {
+
+        const section = sections[topic];
+
+        const sectionExists =
+            section && document.getElementById(section);
+
+
+        const navigationButton = sectionExists ? `
+
+            <button
+                type="button"
+                class="pulso-option pulso-go"
+                data-section="${section}">
+
+                Ver en la página
+
+            </button>
+
+        ` : "";
+
+
+        const response = addBlock(`
+
+            <div class="pulso-message">
+
+                ${knowledge[topic]}
+
+                ${navigationButton}
+
+            </div>
+
+        `);
+
+
+        // Respuesta: Proyectos
+
+        if (topic === "projects") {
+
+            addBlock(createOptions(projectOptions));
+
+        }
+
+
+        // Volver al menú
+
+        addBlock(createOptions([
+            ["menu", "Volver al menú"]
+        ]));
+
+
+        // Desplazamiento del chat
+
+        chat.scrollTop +=
+            response.getBoundingClientRect().top -
+            chat.getBoundingClientRect().top -
+            8;
+
+
+        // Estado: Explicando
+
+        setState(PulsoStates.EXPLAIN, 3000);
+
+    };
+
+
+    // Interacciones del chat
+
+    chat.addEventListener("click", (e) => {
+
+        const button = e.target.closest("button");
+
+        if (!button || !chat.contains(button)) return;
+
+
+        const {
+            topic,
+            section
+        } = button.dataset;
+
+
+        // Navegar a una sección
+
+        if (section) {
+
+            if (window.matchMedia("(max-width: 768px)").matches) {
+
+                close();
+
+            }
+
+            goToSection(section);
+
+            return;
+
+        }
+
+
+        // Volver al menú
+
+        if (topic === "menu") {
+
+            const menu = addBlock(
+                createOptions(mainOptions)
+            );
+
+            menu.scrollIntoView({
+                block: "nearest"
+            });
+
+            return;
+
+        }
+
+
+        // Mostrar respuesta seleccionada
+
+        if (topic && Object.hasOwn(knowledge, topic)) {
+
+            showAnswer(topic);
+
+        }
+
+    });
 
 
     avatar.addEventListener("click", () => {
 
         if (panel.classList.contains("active")) {
+
             close();
+
             return;
+
         }
 
+
         setOpen(true);
+
         closeButton?.focus();
+
+
+        // Mensaje de bienvenida
 
         if (!chat.dataset.loaded) {
 
-            chat.innerHTML = `
+            addBlock(`
 
                 <div class="pulso-message">
 
@@ -58,203 +285,13 @@ export function initUI() {
 
                 </div>
 
-                <div class="pulso-options">
+            `);
 
-                    <button type="button"
-                        class="pulso-option"
-                        id="about-kendry">
 
-                        Conocer a Kendry Y. Vargas Gaviria
+            addBlock(createOptions(mainOptions));
 
-                    </button>
-
-                    <button type="button"
-                        class="pulso-option"
-                        id="projects-button">
-
-                        Explorar Proyectos
-
-                    </button>
-
-                    <button type="button"
-                        class="pulso-option">
-
-                        Ver Habilidades
-
-                    </button>
-
-                    <button type="button"
-                        class="pulso-option">
-
-                        Contacto
-
-                    </button>
-
-                </div>
-
-            `;
 
             chat.dataset.loaded = "true";
-
-
-            const aboutButton =
-                document.querySelector("#about-kendry");
-
-            const projectsButton =
-                document.querySelector("#projects-button");
-
-
-            // Respuesta: Sobre mí
-
-            if (aboutButton) {
-
-                aboutButton.addEventListener("click", () => {
-
-                    const response =
-                        document.createElement("div");
-
-                    response.classList.add("pulso-message");
-
-                    response.innerHTML =
-                        knowledge.about;
-
-                    chat.appendChild(response);
-
-                });
-
-            }
-
-
-            // Respuesta: Proyectos
-
-            if (projectsButton) {
-
-                projectsButton.addEventListener("click", () => {
-
-                    const response =
-                        document.createElement("div");
-
-                    response.classList.add("pulso-message");
-
-                    response.innerHTML =
-                        knowledge.projects;
-
-                    chat.appendChild(response);
-
-
-                    const projectOptions =
-                        document.createElement("div");
-
-                    projectOptions.classList.add("pulso-options");
-
-                    projectOptions.innerHTML = `
-
-                        <button type="button"
-                            class="pulso-option"
-                            id="project-coliber">
-
-                            📚 COLIBER
-
-                        </button>
-
-                        <button type="button"
-                            class="pulso-option"
-                            id="project-lunaria">
-
-                            🌙 LUNARIA
-
-                        </button>
-
-                        <button type="button"
-                            class="pulso-option"
-                            id="project-sidein">
-
-                            🔥 SIDEIN
-
-                        </button>
-
-                    `;
-
-                    chat.appendChild(projectOptions);
-
-
-                    // Botón: COLIBER
-
-                    const coliberButton =
-                        document.querySelector("#project-coliber");
-
-
-                    // Botón: LUNARIA
-
-                    const lunariaButton =
-                        document.querySelector("#project-lunaria");
-
-
-                    // Botón: SIDEIN
-
-                    const sideinButton =
-                        document.querySelector("#project-sidein");
-
-
-                    if (coliberButton) {
-
-                        coliberButton.addEventListener("click", () => {
-
-                            const response =
-                                document.createElement("div");
-
-                            response.classList.add("pulso-message");
-
-                            response.innerHTML =
-                                knowledge.coliber;
-
-                            chat.appendChild(response);
-
-                        });
-
-                    }
-
-
-                    if (lunariaButton) {
-
-                        lunariaButton.addEventListener("click", () => {
-
-                            const response =
-                                document.createElement("div");
-
-                            response.classList.add("pulso-message");
-
-                            response.innerHTML =
-                                knowledge.lunaria;
-
-                            chat.appendChild(response);
-
-                        });
-
-                    }
-
-
-                    if (sideinButton) {
-
-                        sideinButton.addEventListener("click", () => {
-
-                            const response =
-                                document.createElement("div");
-
-                            response.classList.add("pulso-message");
-
-                            response.innerHTML =
-                                knowledge.sidein;
-
-                            chat.appendChild(response);
-
-                        });
-
-                    }
-
-                });
-
-            }
 
         }
 
@@ -274,7 +311,14 @@ export function initUI() {
 
     document.addEventListener("keydown", (e) => {
 
-        if (e.key === "Escape" && panel.classList.contains("active")) close();
+        if (
+            e.key === "Escape" &&
+            panel.classList.contains("active")
+        ) {
+
+            close();
+
+        }
 
     });
 

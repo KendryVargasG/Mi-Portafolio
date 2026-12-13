@@ -45,7 +45,7 @@
 }
 
 
-/* Responsive */
+/* Responsive: Ancho de pantalla */
 
 @media (max-width: 768px) {
 
@@ -262,7 +262,7 @@
 }
 
 
-/* Pantalla de celular */
+/* Responsive: Altura de pantalla */
 
 @media (max-height: 500px) {
 
@@ -286,7 +286,7 @@
 }
 
 
-/* Sin movimiento (opcional)*/
+/* Movimiento Reducido */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -300,4 +300,22 @@
         transition: none;
     }
 
+}
+
+
+/* Espaciado entre respuestas */
+#pulso-chat > * + *{
+    margin-top: 12px;
+}
+
+/* Enlaces de las respuestas */
+.pulso-message a{
+    color: #00e5ff;
+}
+
+/* Botón de navegación */
+.pulso-go{
+    display: block;
+    width: 100%;
+    margin-top: 12px;
 }

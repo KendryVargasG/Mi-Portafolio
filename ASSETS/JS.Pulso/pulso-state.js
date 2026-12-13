@@ -1,30 +1,23 @@
 // Pulso - Estados
 
 export const PulsoStates = {
-
     IDLE: "idle",
-    GREETING: "greeting"
-
+    GREETING: "wave",
+    EXPLAIN: "explain"
 };
 
-let currentState = PulsoStates.IDLE;
+let timer;
 
 
-// Cambiar estado
+export function setState(state, duration) {
 
-export function setState(newState) {
+    const image = document.querySelector("#pulso-avatar img");
+    if (!image) return;
 
-    currentState = newState;
+    clearTimeout(timer);
+    image.src = `ASSETS/img.Pulso/pulso-${state}.webp`;
 
-    console.log(`PULSO → ${newState}`);
-
-}
-
-
-// Obtener estado actual
-
-export function getState() {
-
-    return currentState;
-
+    if (duration) {
+        timer = setTimeout(() => setState(PulsoStates.IDLE), duration);
+    }
 }
