@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
         setState(PulsoStates.GREETING);
 
         pulsoImage.src =
-            "ASSETS/img.Pulso/pulso-wave.png";
+            "ASSETS/img.Pulso/pulso-wave.webp";
 
 
         setTimeout(() => {
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
             setState(PulsoStates.IDLE);
 
             pulsoImage.src =
-                "ASSETS/img.Pulso/pulso-idle.png";
+                "ASSETS/img.Pulso/pulso-idle.webp";
 
         }, 3000);
 
