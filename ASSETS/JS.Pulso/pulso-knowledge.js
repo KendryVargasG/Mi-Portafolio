@@ -134,7 +134,7 @@ export const knowledge = {
     <br><br>
 
 
-    <strong>Electrónica:</strong> Arduino IDE, Impresión en 3D, PLC Siemens LOGO!, diseño y elaboración de PCB, Montaje de  circuitos, interpretación de planos e instrumentación Industrial.
+    <strong>Electrónica:</strong> Arduino IDE, Impresión en 3D, PLC Siemens LOGO!, Diseño y elaboración de PCB, Montaje de circuitos, interpretación de planos e instrumentación Industrial.
 
     `,
 
