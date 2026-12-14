@@ -1,6 +1,7 @@
 import {
     PulsoStates,
-    setState
+    setState,
+    restState
 } from './pulso-state.js';
 
 
@@ -20,7 +21,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Estado Pulso: Saludando
 
-        setState(PulsoStates.GREETING, 3000);
+        // Nota Relevante: Solo saluda si el visitante aún no abrió el panel
+        
+        if (restState() === PulsoStates.IDLE) {
+            setState(PulsoStates.GREETING, 3000);
+        }
 
     }, 3000);
 

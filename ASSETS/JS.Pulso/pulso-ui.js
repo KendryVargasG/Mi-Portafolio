@@ -2,7 +2,8 @@ import { knowledge } from './pulso-knowledge.js';
 
 import {
     PulsoStates,
-    setState
+    setState,
+    restState
 } from './pulso-state.js';
 
 import {
@@ -108,6 +109,9 @@ export function initUI() {
 
         avatar.setAttribute("aria-expanded", String(open));
 
+        // Estado: Escuchando o en reposo
+        setState(restState());
+
     };
 
 
@@ -188,6 +192,11 @@ export function initUI() {
     };
 
 
+    // Evita respuestas repetidas mientras PULSO piensa
+
+    let isThinking = false;
+
+
     // Interacciones del chat
 
     chat.addEventListener("click", (e) => {
@@ -241,7 +250,20 @@ export function initUI() {
 
         if (topic && Object.hasOwn(knowledge, topic)) {
 
-            showAnswer(topic);
+            if (isThinking) return;
+
+            isThinking = true;
+
+            // Estado: Pensando 
+            setState(PulsoStates.THINKING);
+
+            setTimeout(() => {
+
+                isThinking = false;
+
+                showAnswer(topic);
+
+            }, 500);
 
         }
 
