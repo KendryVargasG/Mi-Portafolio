@@ -23,7 +23,7 @@ export function initNav() {
     if (e.target.closest('a')) setOpen(false);
   });
 
-  // Cerrar con Esc
+  // Cerrar con Escape
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') setOpen(false);
   });
